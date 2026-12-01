@@ -14,3 +14,4 @@ minimumReleaseAgeExclude:
   - '@vitest/ui@5.1.1'
   - '@vitest/utils@5.1.1'
   - vitest@5.1.1
+  - '@extport/sdk@0.0.12'
